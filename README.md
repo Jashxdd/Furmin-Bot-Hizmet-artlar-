@@ -1,1 +1,1 @@
-# Furmin-Bot-Hizmet-artlar-
+# Furmin-Bot-Hizmet-Sartlari
